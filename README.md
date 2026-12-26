@@ -1,4 +1,4 @@
-# Kannojia Events
+# Nn events
 
 A responsive Indian wedding planner concept built with React, Vite, Tailwind CSS, and Framer Motion.
 
@@ -30,7 +30,7 @@ Deploy the contents of dist to any static hosting provider. No server-side code 
 
 ## Before launching for a real business
 
-Kannojia Events is a working concept brand. Couple stories are labeled illustrative; the gallery is an inspiration collection. Replace these with approved business content, actual contact information, and owned social profile URLs. Current social links open inspiration destinations.
+Nn events is a working concept brand. Couple stories are labeled illustrative; the gallery is an inspiration collection. Replace these with approved business content, actual contact information, and owned social profile URLs. Current social links open inspiration destinations.
 
 The form is intentionally frontend-only: it does not send enquiries. It validates details, displays a summary, and downloads a text brief. To receive enquiries, connect an approved form service or your backend and update the confirmation text.
 

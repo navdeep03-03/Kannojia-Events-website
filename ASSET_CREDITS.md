@@ -20,4 +20,4 @@ Photography is sourced from Pexels and used as an inspiration collection, not as
 
 The ceremony MP4 contains no audio track. No music is included. Photographs are resized and compressed through Pexels image delivery.
 
-Fonts: Cormorant Garamond and DM Sans via Google Fonts. Icons: Lucide. The Kannojia Events monogram and decorative arrangements are original interface elements.
+Fonts: Cormorant Garamond and DM Sans via Google Fonts. Icons: Lucide. The Nn events monogram and decorative arrangements are original interface elements.

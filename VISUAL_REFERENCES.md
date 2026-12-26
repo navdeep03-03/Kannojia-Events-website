@@ -1,4 +1,4 @@
-# Additional visual references for Kannojia Events
+# Additional visual references for Nn events
 
 These eight sources extend the user’s references for royal cinematic visuals, rich floral mandaps, editorial bridal portraits, and warm luxury lighting. The notes below are proposed art direction, not claims that these creators endorse or supply this website.
 

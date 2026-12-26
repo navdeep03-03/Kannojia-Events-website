@@ -179,14 +179,14 @@ function Brand({ light = false }) {
     <a
       className={'brand ' + (light ? 'brand-light' : '')}
       href="#home"
-      aria-label="Kannojia Events home"
+      aria-label="Nn events home"
     >
       <span className="brand-mark">
         <Leaf strokeWidth={1} />
-        <span>K</span>
+        <span>N</span>
       </span>
       <span className="brand-type">
-        KANNOJIA <small>EVENTS</small>
+        Nn <small>events</small>
       </span>
     </a>
   );
@@ -375,7 +375,7 @@ function Contact() {
   };
   function download() {
     const text =
-      'YOUR KANNOJIA EVENTS WEDDING BRIEF\n\n' +
+      'YOUR NN EVENTS WEDDING BRIEF\n\n' +
       Object.entries(brief)
         .map(([k, v]) => k.charAt(0).toUpperCase() + k.slice(1) + ': ' + v)
         .join('\n');
@@ -775,7 +775,7 @@ export default function App() {
               </div>
             </Reveal>
             <Reveal className="about-copy" delay={0.15}>
-              <Eyebrow>THE HEART OF KANNOJIA EVENTS</Eyebrow>
+              <Eyebrow>THE HEART OF NN EVENTS</Eyebrow>
               <h2>
                 <PopText>
                   Every love story deserves
@@ -788,7 +788,7 @@ export default function App() {
                 with you.
               </p>
               <p>
-                At Kannojia Events, we bring those moments to life. Blending the
+                At Nn events, we bring those moments to life. Blending the
                 richness of Indian traditions with a fresh, thoughtful
                 perspective, we create weddings that feel deeply personal and
                 effortlessly extraordinary.
@@ -1152,7 +1152,7 @@ export default function App() {
         </div>
         <div className="container footer-bottom">
           <span>
-            © {new Date().getFullYear()} Kannojia Events. Made with love.
+            © {new Date().getFullYear()} Nn events. Made with love.
           </span>
           <span>
             A wedding planning concept · Photography by Pexels creators
