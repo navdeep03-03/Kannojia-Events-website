@@ -1,0 +1,74 @@
+[
+  {
+    "name": "The Wedding Filmer",
+    "category": "Cinematic storytelling",
+    "url": "https://www.theweddingfilmer.com/",
+    "direction": "Use as a reference for an emotional sequence: the bride’s arrival, a family reaction, the vows, then a wide venue reveal.",
+    "placement": "Hero film & cinematic showcase",
+    "image": "36836726",
+    "preview": "https://cdn.prod.website-files.com/658138cfb5ff0b77ba94f1a6/6adb0dbbf95b8ed9a2d19679_For%20website%20Images%20%20(38).png"
+  },
+  {
+    "name": "House On The Clouds",
+    "category": "Editorial photography",
+    "url": "https://www.houseontheclouds.com/",
+    "direction": "Study the mix of intimate candid moments, airy portraits, and quiet detail shots. Build gallery sequences that tell a story.",
+    "placement": "Gallery & couple stories",
+    "image": "36248940",
+    "preview": "https://images.squarespace-cdn.com/content/v1/60b40cb3dd6dc9347755b5ab/3b5087c6-a3ed-4a4e-9617-8332c38ca134/SIDD8608+full+2.jpg?format=750w"
+  },
+  {
+    "name": "Stories by Joseph Radhik",
+    "category": "Portraits & emotion",
+    "url": "https://storiesbyjosephradhik.com/joseph",
+    "direction": "Use as a reference for expressive lighting, natural emotion, and wide compositions that connect the couple to their surroundings.",
+    "placement": "Hero poster & bridal portraits",
+    "image": "32235790",
+    "preview": "https://images.squarespace-cdn.com/content/v1/58590703e4fcb586c80e4914/1580502104689-PTO2NCSVUEAR6UE49W9C/ACTION+SBJR_KV1-8.jpg?format=750w"
+  },
+  {
+    "name": "Devika Narain & Company",
+    "category": "Florals & Indian craft",
+    "url": "https://www.devikanarainandcompany.com/",
+    "direction": "Translate the focus on personal histories and Indian craft into layered florals, textile details, and a considered mandap story.",
+    "placement": "Décor service & mandap gallery",
+    "image": "39797465",
+    "preview": "https://images.squarespace-cdn.com/content/v1/59009122d1758e6490cd3f08/1686895970327-828BL5KQ99COFP1ZGQZF/NiraShamilDay3-RPP_2461.jpg?format=750w"
+  },
+  {
+    "name": "The Oberoi Udaivilas",
+    "category": "Royal architecture",
+    "url": "https://www.oberoihotels.com/hotels-in-udaipur/",
+    "direction": "Use palace arches, garden vistas, and lakeside scale as a direction for destination imagery and architectural framing.",
+    "placement": "Destination weddings",
+    "image": "33417236",
+    "preview": "https://www.oberoihotels.com/-/media/oberoi-hotel/udaivilas-resized/udaivilas/overview/banner/desktop1920x980/3.jpg"
+  },
+  {
+    "name": "Umaid Bhawan Palace",
+    "category": "Heritage & grandeur",
+    "url": "https://www.tajhotels.com/en-in/hotels/umaid-bhawan-palace-jodhpur",
+    "direction": "Study the relationship between golden stone, grand spaces, and restrained luxury. Let one architectural image carry a section.",
+    "placement": "Royal & luxury weddings",
+    "image": "29350113",
+    "preview": "https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/6c3d1b4f8453abc8161fbe49d229ef9d6ffc7809-1280x1742.jpg"
+  },
+  {
+    "name": "Rani Pink",
+    "category": "Celebration colour",
+    "url": "https://www.wedmegood.com/profile/Rani-Pink-33240",
+    "direction": "Use as a reference for expressive colour, customised décor, and a warmer, more playful haldi and mehendi collection.",
+    "placement": "Pre-wedding celebrations",
+    "image": "35457633",
+    "preview": "https://image.wedmegood.com/resized/800X/uploads/member/33240/1455707796_rani_pink_008.jpg"
+  },
+  {
+    "name": "Vogue India · Sabyasachi bridal story",
+    "category": "Bridal styling",
+    "url": "https://www.vogue.in/wedding-wardrobe/collection/adwaita-nayar-red-gold-sabyasachi-bridal-lehenga-necklace-jhumka-mathapatti-chooda-bangles-udaipur-wedding",
+    "direction": "Study red-and-gold styling, jewellery details, and the balance of full-length silhouettes with close-up editorial portraits.",
+    "placement": "Bridal portraits & image art direction",
+    "image": "17680902",
+    "preview": "https://assets.vogue.in/photos/682b69359c1cd8ea2635985f/16:9/w_1280,c_limit/Adwaita-Nayar-Sabyasachi-lehenga.jpg"
+  }
+]
